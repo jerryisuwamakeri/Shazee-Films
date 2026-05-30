@@ -1,0 +1,9 @@
+{
+  "pid": 30394,
+  "startedAt": 1780145951813,
+  "command": "dev",
+  "cwd": "/Users/mac/Documents/projects/shazeefilms",
+  "port": 3030,
+  "hostname": "::1",
+  "url": "http://[::1]:3030"
+}
